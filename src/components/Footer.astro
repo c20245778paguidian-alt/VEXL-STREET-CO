@@ -18,24 +18,26 @@
 
 <style>
   footer {
-    background: #050505;
-    color: white;
+    background: var(--surface);
+    color: var(--text);
     text-align: center;
-    padding: 40px 20px;
+    padding: 42px 20px;
+    border-top: 1px solid var(--border);
   }
 
   footer img {
-    width: 120px;
-    height: 75px;
+    width: 38px;
+    height: 38px;
     object-fit: contain;
     margin-bottom: 15px;
     background: transparent;
-    filter: invert(1);
+    filter: var(--logo-filter);
   }
 
   footer p {
-    color: #bbb;
+    color: var(--muted);
     margin: 10px 0;
+    font-size: 13px;
   }
 
   .footer-links {
@@ -47,14 +49,18 @@
   }
 
   .footer-links a {
-    color: white;
+    color: var(--muted);
     text-decoration: none;
-    font-size: 14px;
+    font-size: 13px;
+  }
+
+  .footer-links a:hover {
+    color: var(--text);
   }
 
   .copyright {
     font-size: 12px;
-    border-top: 1px solid #333;
+    border-top: 1px solid var(--border);
     padding-top: 20px;
   }
 </style>

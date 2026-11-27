@@ -80,7 +80,7 @@
 
 <style>
   .about {
-    background: #0e1728;
+    background: var(--surface-muted);
     overflow: hidden;
   }
 
@@ -115,40 +115,23 @@
   }
 
   .about-content h2 {
-    text-decoration: underline;
-    text-decoration-color: #38bdf8;
-    text-decoration-thickness: 3px;
-    text-underline-offset: 10px;
+    text-decoration: none;
   }
 
   .about-content p:not(.eyebrow) {
-    color: #b6c2d3;
-    line-height: 1.9;
+    color: var(--muted);
+    line-height: 1.8;
     margin-bottom: 15px;
   }
 
   .code-visual {
-    position: relative;
-    isolation: isolate;
-    padding: 1px;
-    border: 1px solid #2b4662;
-    border-radius: 14px;
-    background: linear-gradient(135deg, #1d344c, #0d1728 55%, #12324b);
-    box-shadow: 0 25px 80px #02061780, 0 0 40px #38bdf81a;
+    border: 1px solid var(--border);
+    border-radius: 2px;
+    background: var(--surface);
   }
 
   .code-visual::before {
-    position: absolute;
-    z-index: -1;
-    top: -25px;
-    right: -25px;
-    width: 140px;
-    height: 140px;
-    border-radius: 50%;
-    background: #0ea5e933;
-    filter: blur(35px);
-    content: "";
-    animation: orb-drift 6s ease-in-out infinite alternate;
+    content: none;
   }
 
   .editor-bar,
@@ -157,12 +140,12 @@
     align-items: center;
     justify-content: space-between;
     padding: 16px 20px;
-    color: #93a4b8;
+    color: var(--muted);
     font: 11px/1.4 "Courier New", monospace;
   }
 
   .editor-bar {
-    border-bottom: 1px solid #26384b;
+    border-bottom: 1px solid var(--border);
   }
 
   .window-dots {
@@ -176,17 +159,17 @@
     width: 7px;
     height: 7px;
     border-radius: 50%;
-    background: #fb7185;
+    background: var(--accent);
   }
 
   .window-dots i:nth-child(2) {
-    background: #fbbf24;
+    background: var(--border);
   }
 
   .window-dots i:nth-child(3),
   .live-status i,
   .editor-footer i {
-    background: #34d399;
+    background: var(--accent);
   }
 
   .live-status,
@@ -194,13 +177,12 @@
     display: flex;
     align-items: center;
     gap: 7px;
-    color: #a8b8ca;
+    color: var(--muted);
   }
 
   .live-status i,
   .editor-footer i {
-    box-shadow: 0 0 10px #34d399;
-    animation: status-pulse 1.8s ease-in-out infinite;
+    box-shadow: none;
   }
 
   .code-lines {
@@ -208,7 +190,7 @@
     gap: 18px;
     padding: 28px 20px;
     overflow: hidden;
-    color: #d7e3f0;
+    color: var(--text);
     font: clamp(10px, 1.4vw, 13px)/1.5 "Courier New", monospace;
   }
 
@@ -242,26 +224,26 @@
   }
 
   .line-number {
-    color: #52677e;
+    color: var(--muted);
   }
 
   .code-line b {
-    color: #c084fc;
+    color: var(--accent);
     font-weight: normal;
   }
 
   .code-line em {
-    color: #86efac;
+    color: var(--muted);
     font-style: normal;
   }
 
   .code-line strong {
-    color: #67e8f9;
+    color: var(--accent);
     font-weight: normal;
   }
 
   .code-line .comment {
-    color: #71859b;
+    color: var(--muted);
   }
 
   .code-line .indent {
@@ -274,16 +256,16 @@
     height: 15px;
     margin-left: 4px;
     vertical-align: middle;
-    background: #38bdf8;
+    background: var(--accent);
     animation: cursor-blink 1s steps(2, start) infinite;
   }
 
   .editor-footer {
-    border-top: 1px solid #26384b;
+    border-top: 1px solid var(--border);
   }
 
   .editor-footer b {
-    color: #67e8f9;
+    color: var(--accent);
     font-weight: normal;
   }
 
@@ -315,7 +297,7 @@
   @keyframes status-pulse {
     50% {
       opacity: 0.45;
-      box-shadow: 0 0 3px #34d399;
+      box-shadow: none;
     }
   }
 

@@ -19,71 +19,73 @@
 
 <style>
   .navbar {
-    background: #080808;
-    color: white;
-    padding: 12px 7%;
+    background: var(--surface);
+    color: var(--text);
+    padding: 10px 8%;
     display: flex;
     justify-content: space-between;
     align-items: center;
     position: sticky;
     top: 0;
     z-index: 100;
+    border-bottom: 1px solid var(--border);
   }
 
   .logo {
     display: flex;
     align-items: center;
     gap: 10px;
-    color: white;
+    color: var(--text);
     text-decoration: none;
   }
 
   .logo img {
-    width: 120px;
-    height: 70px;
+    width: 36px;
+    height: 36px;
     object-fit: contain;
     display: block;
     background: transparent;
-    filter: invert(1);
+    filter: var(--logo-filter);
   }
 
   .logo span {
-    font-size: 20px;
-    font-weight: 800;
-    letter-spacing: 3px;
+    font-size: 16px;
+    font-weight: 650;
+    letter-spacing: 0.14em;
   }
 
   nav {
     display: flex;
     align-items: center;
-    gap: 25px;
+    gap: 22px;
     flex-wrap: wrap;
   }
 
   nav a {
-    color: white;
+    color: var(--muted);
     text-decoration: none;
-    font-size: 14px;
-    transition: color 0.3s;
+    font-size: 13px;
+    transition: color 0.2s;
   }
 
   nav a:hover {
-    color: #38bdf8;
+    color: var(--text);
   }
 
   #theme-toggle {
-    border: 1px solid #38bdf8;
-    border-radius: 4px;
-    padding: 8px 12px;
+    border: 1px solid var(--border);
+    border-radius: 2px;
+    padding: 7px 10px;
     background: transparent;
-    color: white;
+    color: var(--text);
     font: inherit;
+    font-size: 12px;
     cursor: pointer;
   }
 
   #theme-toggle:hover {
-    background: #38bdf8;
-    color: #08111f;
+    border-color: var(--accent);
+    color: var(--accent);
   }
 
   @media (max-width: 768px) {
