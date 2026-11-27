@@ -6,6 +6,12 @@
     help people manage information and solve everyday problems.
   </p>
   <a href="#projects" class="btn">Explore My Work</a>
+  <img
+    class="hero-image"
+    src="/images/hero-friends.png"
+    alt="Friends enjoying a day together on the beach"
+    fetchpriority="high"
+  />
 </section>
 
 <style>
@@ -40,7 +46,20 @@
     color: var(--muted);
   }
 
+  .hero-image {
+    display: block;
+    width: min(100%, 480px);
+    height: auto;
+    margin-top: 32px;
+    border: 1px solid var(--border);
+    border-radius: 2px;
+  }
+
   @media (max-width: 600px) {
+    .hero {
+      padding: 64px 20px;
+    }
+
     .hero h1 {
       letter-spacing: 1px;
     }

@@ -15,37 +15,45 @@
       <a href="#projects" class="btn">See Programming Examples</a>
     </div>
 
-    <div class="code-visual" aria-hidden="true">
-      <div class="editor-bar">
-        <div class="window-dots"><i></i><i></i><i></i></div>
-        <span class="file-name">solution.ts</span>
-        <span class="live-status"><i></i> LIVE</span>
-      </div>
-      <div class="code-lines">
-        <div class="code-line">
-          <span class="line-number">01</span>
-          <code><b>const</b> goal = <em>"solve problems";</em></code>
+    <div class="about-visuals">
+      <img
+        class="about-photo"
+        src="/images/about-photo.png"
+        alt="Friends visiting Disneyland together"
+        loading="lazy"
+      />
+      <div class="code-visual" aria-hidden="true">
+        <div class="editor-bar">
+          <div class="window-dots"><i></i><i></i><i></i></div>
+          <span class="file-name">solution.ts</span>
+          <span class="live-status"><i></i> LIVE</span>
         </div>
-        <div class="code-line">
-          <span class="line-number">02</span>
-          <code><b>function</b> <strong>buildSystem</strong>() &#123;</code>
+        <div class="code-lines">
+          <div class="code-line">
+            <span class="line-number">01</span>
+            <code><b>const</b> goal = <em>"solve problems";</em></code>
+          </div>
+          <div class="code-line">
+            <span class="line-number">02</span>
+            <code><b>function</b> <strong>buildSystem</strong>() &#123;</code>
+          </div>
+          <div class="code-line">
+            <span class="line-number">03</span>
+            <code class="indent"><b>return</b> <em>"useful solutions";</em></code>
+          </div>
+          <div class="code-line">
+            <span class="line-number">04</span>
+            <code>&#125;</code>
+          </div>
+          <div class="code-line">
+            <span class="line-number">05</span>
+            <code><span class="comment">// keep learning, keep building</span><span class="cursor"></span></code>
+          </div>
         </div>
-        <div class="code-line">
-          <span class="line-number">03</span>
-          <code class="indent"><b>return</b> <em>"useful solutions";</em></code>
+        <div class="editor-footer">
+          <span><i></i> SYSTEM READY</span>
+          <span>BUILDING <b>100%</b></span>
         </div>
-        <div class="code-line">
-          <span class="line-number">04</span>
-          <code>&#125;</code>
-        </div>
-        <div class="code-line">
-          <span class="line-number">05</span>
-          <code><span class="comment">// keep learning, keep building</span><span class="cursor"></span></code>
-        </div>
-      </div>
-      <div class="editor-footer">
-        <span><i></i> SYSTEM READY</span>
-        <span>BUILDING <b>100%</b></span>
       </div>
     </div>
   </div>
@@ -96,6 +104,22 @@
 
   .about-content {
     max-width: 620px;
+  }
+
+  .about-visuals {
+    display: grid;
+    gap: 20px;
+    min-width: 0;
+  }
+
+  .about-photo {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    object-position: center 42%;
+    border: 1px solid var(--border);
+    border-radius: 2px;
   }
 
   .about-content > :nth-child(2) {
@@ -328,10 +352,14 @@
       grid-template-columns: 1fr;
     }
 
-    .code-visual {
+    .about-visuals {
       width: 100%;
       max-width: 560px;
       margin: 20px auto 0;
+    }
+
+    .code-visual {
+      width: 100%;
     }
   }
 

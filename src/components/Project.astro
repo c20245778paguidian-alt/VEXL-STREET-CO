@@ -21,11 +21,21 @@ const examples = [
 ---
 
 <section id="projects" class="section portfolio">
-  <h2>PROJECTS</h2>
-  <p class="section-description">
-    Example project directions that bring together programming,
-    data management, and user-focused design.
-  </p>
+  <div class="project-intro">
+    <div class="project-copy">
+      <h2>PROJECTS</h2>
+      <p class="section-description">
+        Example project directions that bring together programming,
+        data management, and user-focused design.
+      </p>
+    </div>
+    <img
+      class="project-image"
+      src="/images/project-photo.png"
+      alt="Friends collaborating at computers on a project"
+      loading="lazy"
+    />
+  </div>
 
   <div class="cards">
     {examples.map((example) => (
@@ -39,6 +49,29 @@ const examples = [
     background: var(--surface-muted);
   }
 
+  .project-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 220px;
+    align-items: center;
+    gap: 48px;
+    max-width: 760px;
+    margin: 0 auto;
+    text-align: left;
+  }
+
+  .project-copy .section-description {
+    margin: 0;
+  }
+
+  .project-image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    border: 1px solid var(--border);
+    border-radius: 2px;
+  }
+
   .cards {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -48,8 +81,29 @@ const examples = [
   }
 
   @media (max-width: 768px) {
+    .project-intro {
+      grid-template-columns: minmax(0, 1fr) 180px;
+      gap: 28px;
+    }
+
     .cards {
       grid-template-columns: 1fr;
+    }
+  }
+
+  @media (max-width: 560px) {
+    .project-intro {
+      grid-template-columns: 1fr;
+      text-align: center;
+    }
+
+    .project-copy .section-description {
+      margin: 0 auto;
+    }
+
+    .project-image {
+      width: min(100%, 240px);
+      margin: 0 auto;
     }
   }
 </style>
